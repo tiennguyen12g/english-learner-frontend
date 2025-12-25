@@ -12,12 +12,25 @@ export default defineConfig({
       key: fs.readFileSync('./certs/localhost+2-key.pem'),
       cert: fs.readFileSync('./certs/localhost+2.pem'),
     },
-    port: 5180,
+    port: 5190,
     host: true,   // binds 0.0.0.0
+    proxy: {
+      // Proxy /uploads requests to backend (via nginx on port 443)
+      // This allows Vite dev server to serve static files from backend
+      '/uploads': {
+        target: process.env.VITE_API_BASE_URL || 'https://172.16.255.206:443',
+        changeOrigin: true,
+        secure: false, // Allow self-signed certificates
+        rewrite: (path) => path, // Keep the path as-is
+      },
+    },
   },
-  base: "/Vite-React-TS-Template/",   // 👈 REQUIRED for GitHub Pages
+  base: "/english-learner/",   // 👈 REQUIRED for GitHub Pages
   resolve: {
     alias: {
+      // Force all packages to use the same React instance
+      "react": path.resolve(__dirname, "./node_modules/react"),
+      "react-dom": path.resolve(__dirname, "./node_modules/react-dom"),
       "@": path.resolve(__dirname, "./src"),
       "@components": path.resolve(__dirname, "./src/components"),
       "@ui": path.resolve(__dirname, "./src/components/ui"),
@@ -34,5 +47,9 @@ export default defineConfig({
       "@i18n": path.resolve(__dirname, "./src/i18n"),
       "@playground": path.resolve(__dirname, "./src/playground"),
     },
+  },
+  optimizeDeps: {
+    include: ["react", "react-dom"],
+    force: true, // Force re-optimization
   },
 });

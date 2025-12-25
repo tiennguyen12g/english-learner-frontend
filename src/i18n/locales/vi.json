@@ -3,7 +3,7 @@
     "english": "Tiếng Anh",
     "vietnamese": "Tiếng Việt"
   },
-    "error404": {
+  "error404": {
     "title": "Trang không tìm thấy",
     "description": "Xin lỗi, trang bạn đang tìm kiếm không tồn tại hoặc đã bị di chuyển.",
     "description2": "Vui lòng kiểm tra lại đường dẫn hoặc quay lại trang chủ.",
@@ -28,7 +28,14 @@
       "bioPlaceholder": "Hãy cho chúng tôi biết về bạn...",
       "avatar": "Ảnh Đại Diện",
       "changeAvatar": "Đổi Ảnh Đại Diện",
-      "removeAvatar": "Xóa Ảnh Đại Diện"
+      "removeAvatar": "Xóa Ảnh Đại Diện",
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "buttons": {
+        "edit": "Chỉnh Sửa Hồ Sơ",
+        "upload": "Tải Ảnh Đại Diện Mới",
+        "remove": "Xóa Ảnh Đại Diện"
+      }
     },
     "account": {
       "title": "Cài Đặt Tài Khoản",
@@ -83,7 +90,7 @@
       "avatarUpdated": "Cập nhật ảnh đại diện thành công"
     }
   },
-"auth": {
+  "auth": {
     "email": "Địa chỉ Email",
     "password": "Mật khẩu",
     "confirmPassword": "Xác nhận Mật khẩu",
@@ -105,6 +112,16 @@
       "createAccount": "Tạo Tài khoản",
       "orSignUpWith": "Hoặc Đăng ký với",
       "haveAccount": "Đã có tài khoản?"
+    },
+    "validation": {
+      "emailRequired": "Email là bắt buộc",
+      "emailInvalid": "Vui lòng nhập địa chỉ email hợp lệ",
+      "passwordRequired": "Mật khẩu là bắt buộc",
+      "passwordMinLength": "Mật khẩu phải có ít nhất 8 ký tự",
+      "nameRequired": "Tên là bắt buộc",
+      "confirmPasswordRequired": "Vui lòng xác nhận mật khẩu",
+      "passwordsNotMatch": "Mật khẩu không khớp",
+      "termsRequired": "Bạn phải đồng ý với điều khoản và điều kiện"
     }
   },
   "confirmDelete": {
@@ -141,12 +158,12 @@
       "close": "Đóng"
     }
   },
-    "infoModal": {
+  "infoModal": {
     "action": {
       "close": "Đóng"
     }
   },
-    "warningModal": {
+  "warningModal": {
     "action": {
       "close": "Đóng"
     }
@@ -178,6 +195,57 @@
     "deleteItems": "Xóa {{count}} mục",
     "successCommon": "Thao tác thành công",
     "warningCommon": "Thao tác có thể rủi ro!"
+  },
+  "home": {
+    "hero": {
+      "title": "Học Tiếng Anh với Tự Tin",
+      "subtitle": "Hành trình học tiếng Anh cá nhân hóa của bạn bắt đầu từ đây",
+      "description": "Làm chủ tiếng Anh theo tốc độ của riêng bạn với các bài học tương tác, xây dựng từ vựng và theo dõi tiến độ.",
+      "getStarted": "Bắt Đầu",
+      "learnMore": "Tìm Hiểu Thêm"
+    },
+    "features": {
+      "title": "Tại Sao Chọn Chúng Tôi?",
+      "subtitle": "Mọi thứ bạn cần để xuất sắc trong tiếng Anh",
+      "vocabulary": {
+        "title": "Xây Dựng Từ Vựng",
+        "description": "Mở rộng vốn từ vựng với hàng nghìn từ, cụm từ và thành ngữ"
+      },
+      "progress": {
+        "title": "Theo Dõi Tiến Độ",
+        "description": "Giám sát hành trình học tập của bạn với báo cáo tiến độ và phân tích chi tiết"
+      },
+      "practice": {
+        "title": "Luyện Tập Mọi Lúc",
+        "description": "Học mọi lúc mọi nơi với nền tảng thân thiện với di động, có sẵn 24/7"
+      },
+      "personalized": {
+        "title": "Học Tập Cá Nhân Hóa",
+        "description": "Nội dung tùy chỉnh dựa trên trình độ và mục tiêu học tập của bạn"
+      }
+    },
+    "contact": {
+      "title": "Liên Hệ",
+      "subtitle": "Chúng tôi rất muốn nghe từ bạn",
+      "email": "Email",
+      "phone": "Điện Thoại",
+      "address": "Địa Chỉ",
+      "sendMessage": "Gửi Tin Nhắn"
+    },
+    "social": {
+      "title": "Theo Dõi Chúng Tôi",
+      "subtitle": "Kết nối với cộng đồng của chúng tôi"
+    },
+    "navigation": {
+      "home": "Trang Chủ",
+      "login": "Đăng Nhập",
+      "signup": "Đăng Ký",
+      "about": "Giới Thiệu",
+      "contact": "Liên Hệ"
+    },
+    "footer": {
+      "copyright": "© 2024 English Learner. Tất cả quyền được bảo lưu.",
+      "description": "Đối tác tin cậy của bạn trong việc học ngôn ngữ tiếng Anh"
+    }
   }
 }
-

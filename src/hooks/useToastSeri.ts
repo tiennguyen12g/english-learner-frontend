@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import Notication, {type NotificationType, type NotificationPosition, type NotificationProps} from "../components/ui/toast"
+import {Notification, type NotificationType, type NotificationPosition, type NotificationProps} from '@tnbt/react-favorit-style';
 
 interface NotificationProps_Extend extends NotificationProps {
     id: string | number

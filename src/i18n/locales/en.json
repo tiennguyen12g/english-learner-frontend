@@ -28,7 +28,15 @@
       "bioPlaceholder": "Tell us about yourself...",
       "avatar": "Profile Picture",
       "changeAvatar": "Change Avatar",
-      "removeAvatar": "Remove Avatar"
+      "removeAvatar": "Remove Avatar",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "buttons": {
+        "edit": "Edit Profile",
+        "upload": "Upload New Avatar",
+        "remove": "Remove Avatar"
+      }
+
     },
     "account": {
       "title": "Account Settings",
@@ -105,6 +113,16 @@
       "createAccount": "Create Account",
       "orSignUpWith": "or Sign Up with",
       "haveAccount": "Already have an account?"
+    },
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordMinLength": "Password must be at least 8 characters",
+      "nameRequired": "Name is required",
+      "confirmPasswordRequired": "Please confirm your password",
+      "passwordsNotMatch": "Passwords do not match",
+      "termsRequired": "You must agree to the terms and conditions"
     }
   },
   "confirmDelete": {
@@ -172,6 +190,58 @@
     "deleteItems": "Delete {{count}} items",
     "successCommon": "Successful operation",
     "warningCommon": "Actions that may involve risk"
+  },
+  "home": {
+    "hero": {
+      "title": "Learn English with Confidence",
+      "subtitle": "Your personalized English learning journey starts here",
+      "description": "Master English at your own pace with interactive lessons, vocabulary building, and progress tracking.",
+      "getStarted": "Get Started",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "title": "Why Choose Us?",
+      "subtitle": "Everything you need to excel in English",
+      "vocabulary": {
+        "title": "Vocabulary Builder",
+        "description": "Expand your vocabulary with thousands of words, phrases, and idioms"
+      },
+      "progress": {
+        "title": "Track Progress",
+        "description": "Monitor your learning journey with detailed progress reports and analytics"
+      },
+      "practice": {
+        "title": "Practice Anytime",
+        "description": "Learn on the go with our mobile-friendly platform available 24/7"
+      },
+      "personalized": {
+        "title": "Personalized Learning",
+        "description": "Customized content based on your level and learning goals"
+      }
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "We'd love to hear from you",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "sendMessage": "Send Message"
+    },
+    "social": {
+      "title": "Follow Us",
+      "subtitle": "Stay connected with our community"
+    },
+    "navigation": {
+      "home": "Home",
+      "login": "Login",
+      "signup": "Sign Up",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "footer": {
+      "copyright": "© 2024 English Learner. All rights reserved.",
+      "description": "Your trusted partner in English language learning"
+    }
   }
 }
 

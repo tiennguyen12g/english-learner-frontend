@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { Input, ButtonCommon } from "@tnbt/react-favorit-style";
+import React, { useState, type Dispatch, type SetStateAction } from "react";
+import { Input, ButtonCommon, SuccessProcessing } from "@tnbt/react-favorit-style";
 import { FaGithub, FaGoogle, FaFacebook } from "react-icons/fa";
 import { MdEmail, MdLock, MdPerson } from "react-icons/md";
 import { useTranslation } from "react-i18next";
@@ -8,9 +8,10 @@ interface SignUpProps {
   onSignUp?: (name: string, email: string, password: string) => void;
   onSocialSignUp?: (provider: "github" | "google" | "facebook") => void;
   onSwitchToLogin?: () => void;
+  setSwitchToLogin?: Dispatch<SetStateAction<boolean>>;
 }
 
-export default function SignUp({ onSignUp, onSocialSignUp, onSwitchToLogin }: SignUpProps) {
+export default function SignUp({ onSignUp, onSocialSignUp, onSwitchToLogin, setSwitchToLogin }: SignUpProps) {
   const { t } = useTranslation();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -24,6 +25,11 @@ export default function SignUp({ onSignUp, onSocialSignUp, onSwitchToLogin }: Si
     confirmPassword?: string;
     terms?: string;
   }>({});
+  const [notificationBox, setNotificationBox] = useState({
+    isProcessing: false,
+    isSuccess: false,
+    isShowNotification: false,
+  });
 
   const validate = () => {
     const newErrors: {
@@ -171,14 +177,14 @@ export default function SignUp({ onSignUp, onSocialSignUp, onSwitchToLogin }: Si
         </ButtonCommon>
       </form>
       {/* Divider */}
-      <div className="relative my-4 flex justify-between" >
+      <div className="relative my-4 flex justify-between">
         <div className=" inset-0 flex items-center w-[30%]">
           <div className="border-t border-gray-300 dark:border-gray-600 w-full"></div>
         </div>
         <div className="relative flex justify-center text-sm">
           <span className="px-2 text-gray-500 dark:text-gray-400">{t("auth.login.orConnectWith")}</span>
         </div>
-                <div className=" inset-0 flex items-center w-[30%]">
+        <div className=" inset-0 flex items-center w-[30%]">
           <div className="border-t border-gray-300 dark:border-gray-600 w-full"></div>
         </div>
       </div>
@@ -233,6 +239,38 @@ export default function SignUp({ onSignUp, onSocialSignUp, onSwitchToLogin }: Si
             {t("auth.login.title")}
           </button>
         </div>
+      )}
+      {notificationBox.isShowNotification && (
+        <SuccessProcessing
+          isProcessing={notificationBox.isProcessing}
+          statusSuccess={notificationBox.isSuccess}
+          onCloseBox={() =>
+            setNotificationBox((prev) => {
+              return { ...prev, isShowNotification: false };
+            })
+          }
+          size="sm"
+          successText="Successful!"
+          errorText="Failed!"
+          waitingText="Creating account..."
+          messageText={t("auth.signup.success.registrationSuccess", "Đăng kí thành công! Hãy đăng nhập.")}
+          newButtonText="Login now"
+          isNewButton={true}
+          newButtonOnClick={() => {
+            console.log("Go to login page");
+            if (setSwitchToLogin) {
+              setSwitchToLogin(true);
+            }
+          }}
+          isAutoNavigate={true}
+          navigateDelaySeconds={5} // 3 seconds
+          autoNavigateFunction={() => {
+            console.log("navigate");
+            if (setSwitchToLogin) {
+              setSwitchToLogin(true);
+            }
+          }}
+        />
       )}
     </div>
   );

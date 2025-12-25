@@ -9,7 +9,7 @@ export default function Error404() {
   const navigate = useNavigate();
 
   const handleGoHome = () => {
-    navigate("/home");
+    navigate("/");
   };
 
   const handleGoBack = () => {
